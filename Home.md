@@ -1,6 +1,4 @@
-# Dynamics 365 Customer Engagement (CRM) DevOps Blogs
-
-## Public blog postings
+## Dynamics 365 Customer Engagement (CRM) DevOps public blog postings
 
  - [Introduction to DevOps for Dynamics 365 Customer Engagement using YAML Based Azure Pipelines](https://blogs.msdn.microsoft.com/crminthefield/2019/02/27/introduction-to-devops-for-dynamics-365-customer-engagement-using-yaml-based-azure-pipelines/)
 
