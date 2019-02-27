@@ -5,4 +5,3 @@
 ## Lesson files
 
  - https://github.com/paulbreuler/D365-CE-DevOps-Tutorial
-https://github.com/paulbreuler/d365-ce-devops-blogs/wiki/_new
